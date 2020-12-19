@@ -1,0 +1,1 @@
+This code was developed on a Linuxcnc Hack weekend hosted in Stuttgart 
