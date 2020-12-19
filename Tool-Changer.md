@@ -1,0 +1,1 @@
+The tool changer is the 8 position DC motor driven device but the encoder plate was not the standard grey scale set up
